@@ -1,0 +1,58 @@
+{
+  "file_name": "synthetic.pdf",
+  "page_count": 2,
+  "pdf_url": null,
+  "chunks": [
+    {
+      "chunk_id": "c1",
+      "chunk_length": 6,
+      "segments": [
+        {
+          "segment_id": "correct",
+          "page_number": 1,
+          "bbox": {
+            "left": 50,
+            "top": 100,
+            "width": 180,
+            "height": 20
+          },
+          "page_width": 600,
+          "page_height": 800,
+          "segment_type": "Caption",
+          "confidence": null,
+          "text": "Quarterly totals"
+        },
+        {
+          "segment_id": "decoy",
+          "page_number": 1,
+          "bbox": {
+            "left": 50,
+            "top": 300,
+            "width": 180,
+            "height": 20
+          },
+          "page_width": 600,
+          "page_height": 800,
+          "segment_type": "Caption",
+          "confidence": null,
+          "text": "Quarterly totals"
+        },
+        {
+          "segment_id": "other-page",
+          "page_number": 2,
+          "bbox": {
+            "left": 50,
+            "top": 100,
+            "width": 180,
+            "height": 20
+          },
+          "page_width": 600,
+          "page_height": 800,
+          "segment_type": "Caption",
+          "confidence": null,
+          "text": "Quarterly totals"
+        }
+      ]
+    }
+  ]
+}

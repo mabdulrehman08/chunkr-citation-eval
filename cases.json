@@ -1,0 +1,42 @@
+[
+  {
+    "segment_id": "correct",
+    "page_number": 1,
+    "bbox": {
+      "left": 50,
+      "top": 100,
+      "width": 180,
+      "height": 20
+    }
+  },
+  {
+    "segment_id": "decoy",
+    "page_number": 1,
+    "bbox": {
+      "left": 50,
+      "top": 100,
+      "width": 180,
+      "height": 20
+    }
+  },
+  {
+    "segment_id": "other-page",
+    "page_number": 1,
+    "bbox": {
+      "left": 50,
+      "top": 100,
+      "width": 180,
+      "height": 20
+    }
+  },
+  {
+    "segment_id": "absent",
+    "page_number": 1,
+    "bbox": {
+      "left": 50,
+      "top": 100,
+      "width": 180,
+      "height": 20
+    }
+  }
+]
